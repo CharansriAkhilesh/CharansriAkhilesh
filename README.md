@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 ## 🚀 About Me<br>Hi, I'm **Charan Sree Akhilesh Kagitapalli**, a Computer Science Engineering graduate with a specialization in **Artificial Intelligence & Machine Learning**.<br><br>- 💻 Java Full Stack Developer<br>- 🌱 Learning BootStrap, React & DSA,<br>- 🤖 Interested in AI, Web Development & Software Engineering<br>- 🔍 Passionate about solving coding challenges and building impactful projects<br>- 📫 Always open to learning, collaboration, and new opportunities
 
 
